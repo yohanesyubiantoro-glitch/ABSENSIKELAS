@@ -1,0 +1,6 @@
+{
+  "name": "Web Absensi Kelas",
+  "description": "Sistem Web Absensi Kelas Modern dan Responsif dengan Database Google Sheets API, Role Admin, Guru, dan Siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
